@@ -1,7 +1,8 @@
 #Table of Contents
 1. [Heading 1](#Heading-1)
 2. [Heading 2](#Heading-2)
-2. [Heading 3](#Heading-3)
+3. [Heading 3](#Heading-3)
+4. [Heading 4](#Heading-4)
 
 # Heading 1
 Sample text... 
@@ -20,3 +21,8 @@ Sample link for email:
 Sample image:
 
 ![Random Picture](https://github.com/SebBergy/TechnicalWritingClass/blob/main/Lyra1.png)
+
+#### Heading 4
+Video example: 
+
+<img src="https://www.youtube.com/watch?v=sxEaUG9Ls-M/o.jpg" style="width:100%;">
